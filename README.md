@@ -89,3 +89,13 @@ PLS-SEM Modeling in Python (plspm)              (5–7 Practitioners, QualCoder)
 * **Update once after your defense:** When you finish the 5–7 expert interviews in early 2027, you only need to change the top status badge to `Completed` and add a short **Phase 2 Expert Themes** table right under Section 3[cite: 3].
 
 Would you like me to draft **LinkedIn Post #1** announcing your thesis proposal milestone and linking to this GitHub repository?
+
+
+
+
+
+
+
+
+
+Social Media Purchase Drivers: What Actually Converts Users? (Malaysia Survey Analysis)Business Problem: Brands invest heavily in social media ads, influencer campaigns, and referral pushes, yet struggle to know which lever actually drives purchases—content/ad appeal, ease of buying, or peer/family pressure.Solution & Approach: Analyzed survey data from 205 active Malaysian social media users (screened from 219 raw responses; zero missing values) in Python (pandas, pingouin, plspm, statsmodels). Validated measurement reliability (Cronbach's α > 0.91 across all constructs) and built a Partial Least Squares Structural Equation Model (PLS-SEM) to measure how much each factor drives purchasing behaviour.Key Findings:Ad & Product Appeal (Attitude) is the #1 driver ($\beta = 0.528, p < 0.001$): Clear product awareness, promotions, and attention-grabbing ads have nearly twice the impact of any other factor.Ease & Channel Trust (Perceived Control) is #2 ($\beta = 0.288, p < 0.001$): Users who see social media as a reliable, low-friction channel are significantly more likely to buy and recommend it.Peer & Family Pressure (Social Norms) is weak/insignificant ($\beta = 0.138, p = 0.064$): In this sample, direct peer pressure does not reliably convert users on its own.Business Recommendations:Prioritize creative & offer clarity: Invest budget in high-converting ad creative, clear promotions, and product discovery rather than relying on generic social-proof messaging.Reduce buying friction: Streamline the path from ad click to checkout so users treat the platform as a trusted buying channel.Next Step (In Progress): Conducting 5–7 qualitative interviews with Malaysian digital marketing practitioners to explain why social norms underperform and how brands can bridge that gap.(Note: Because the dataset is cross-sectional and skewed toward Chinese Malaysian respondents at 81.5%, findings guide strategy for similar segments rather than representing all Malaysian consumers.)
